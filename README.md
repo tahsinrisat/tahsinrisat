@@ -21,7 +21,8 @@ I am a final-year undergraduate student in Microbiology dedicated to bridging we
 
 🌐 Connect & Academic Profiles
 
-• 🎓 ResearchGate:[Md Tahsinul Haque Risat](https://www.researchgate.net/profile/Md-Tahsinul-Haque-Risat-2)
+• 🎓 Google Scholar: https://scholar.google.com/citations?hl=en&user=H_HZV0gAAAAJ
+      ResearchGate:[Md Tahsinul Haque Risat](https://www.researchgate.net/profile/Md-Tahsinul-Haque-Risat-2)
 • 🆔 ORCID:[ [Add Your ORCID Link](https://orcid.org/0009-0004-2445-8179)]
 • 💼 LinkedIn: [linkedin.com/in/tahsinul-haque-risat-305072323](https://www.linkedin.com/in/tahsinul-haque-risat-305072323/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BFKpEfhsWTIuZqps6PiGIGw%3D%3D)
 • 📧 Email: tahsinul.haque2001@gmail.com
